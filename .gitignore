@@ -1,0 +1,18 @@
+# Solo se publica el sitio (index.html, support.js, assets/ y media/ en uso)
+.claude/
+_respaldo/
+_serve.cjs
+*.log
+CrystalDent.dc.html
+.vercel/
+.env*
+media/antes-1.jpg
+media/antes-2.jpg
+media/antes-3.jpg
+media/antes-despues-1.jpg
+media/antes-despues-2.jpg
+media/antes-despues-3.jpg
+media/despues-1.jpg
+media/despues-2.jpg
+media/despues-3.jpg
+media/molar-render.png
