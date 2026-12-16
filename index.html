@@ -442,6 +442,7 @@ html{scroll-behavior:auto}
 </div>
 
 <div style="position:relative;z-index:2;padding:150px clamp(24px,6vw,96px) 72px;max-width:620px">
+<p class="ficcion ficcion--hero" role="note">{{ content.fictionNote }}</p>
 <h1 data-rv="0" class="hero-title" aria-label="{{ heroAriaLabel }}" style="font-size:clamp(34px,4.4vw,60px);line-height:1.1;font-weight:700;letter-spacing:-.03em;margin:0;color:#fff">{{ content.hero.title1 }} <span id="heroRotate" class="hero-rotate accent" aria-hidden="true" style="color:var(--celeste)"><sc-for list="{{ heroWords }}" as="hw" hint-placeholder-count="3"><span style="animation-delay:{{ hw.delay }}">{{ hw.word }}</span></sc-for></span><br>{{ content.hero.title2 }}</h1>
 <p data-rv="150" class="hero-sub" style="font-size:18px;line-height:1.6;max-width:480px;margin:26px 0 0;font-weight:500;color:rgba(255,255,255,.82)">{{ content.hero.sub }}</p>
 <div style="display:flex;align-items:center;gap:20px;margin-top:32px;flex-wrap:wrap">
@@ -758,6 +759,7 @@ html{scroll-behavior:auto}
 <div style="border-top:1px solid rgba(255,255,255,.15);padding-top:24px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;color:rgba(255,255,255,.6)">
 <span>Web y automatización desarrollada por <!-- Enlace de Argo-tex: ver content.footer.agencyWaHref --><a href="{{ content.footer.agencyWaHref }}" target="_blank" rel="noopener noreferrer" class="agency-link" data-demo="agency">Argo-tex</a> · <a href="{{ content.footer.agencyWaHref }}" target="_blank" rel="noopener noreferrer" class="agency-link" data-demo="agency">¿Quieres una así para tu clínica?</a></span>
 <span>{{ content.footer.bottomRight }}</span>
+<p class="ficcion ficcion--footer" role="note">{{ content.fictionNote }}</p>
 <p class="demo-note">{{ content.footer.demoNote }}</p>
 </div>
 </div>
@@ -766,6 +768,9 @@ html{scroll-behavior:auto}
 </div>
 </x-dc>
 <style>
+.ficcion{font-size:14px;font-weight:600;line-height:1.5;color:#0b1120;background:#fde68a;border-radius:12px;padding:10px 14px}
+.ficcion--hero{display:inline-block;max-width:440px;margin:0 0 20px}
+.ficcion--footer{flex-basis:100%;margin:10px 0 0}
 .demo-note{flex-basis:100%;margin:6px 0 0;font-size:13px;line-height:1.6;color:rgba(255,255,255,.7)}
 .habeas{margin:12px 0 0;font-size:12px;line-height:1.6;text-align:center;color:rgba(255,255,255,.8)}
 .habeas-link{color:#fff;text-decoration:underline;text-underline-offset:2px}
@@ -887,6 +892,7 @@ html:has(.legal[open]){overflow:hidden}
 <script type="text/x-dc" data-dc-script>
 const CONTENT = {
   waNumber: "", // Demo: vacío. Con el número real del consultorio (57 + 10 dígitos) se activan los botones de WhatsApp
+  fictionNote: "Aura Dental Studio, la Dra. Valeria Mendoza y sus datos no existen. Demo creada por Argo-tex.",
   brandName: "Aura Dental Studio",
   brandNameShort: "Aura Dental Studio",
   brandTagline: "Odontología Integral",
